@@ -1,0 +1,15 @@
+.song-card{
+  width:180px;
+  background:#181818;
+  padding:15px;
+  border-radius:10px;
+}
+
+.song-card img{
+  width:100%;
+  border-radius:10px;
+}
+
+.song-card h4{
+  margin-top:10px;
+}

@@ -1,0 +1,18 @@
+.sidebar{
+  width:220px;
+  height:100vh;
+  background:black;
+  padding:20px;
+}
+
+.sidebar h2{
+  color:#1DB954;
+  margin-bottom:30px;
+}
+
+.sidebar a{
+  display:block;
+  color:white;
+  text-decoration:none;
+  margin:15px 0;
+}

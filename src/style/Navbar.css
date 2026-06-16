@@ -1,0 +1,12 @@
+.navbar{
+  display:flex;
+  justify-content:flex-end;
+  gap:10px;
+  margin-bottom:20px;
+}
+
+.navbar button{
+  padding:10px 20px;
+  border:none;
+  border-radius:20px;
+}
